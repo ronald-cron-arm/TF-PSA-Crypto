@@ -75,10 +75,6 @@ class CryptoTestRNGConfigChecks(unittest_config_checks.TestConfigChecks):
     """TF-PSA-Crypto unit tests for random generator config checks."""
 
     PROJECT_CONFIG_C = 'core/tf_psa_crypto_config.c'
-    PROJECT_SPECIFIC_INCLUDE_DIRECTORIES = [
-        'drivers/builtin/include',
-        'drivers/pqcp/include',
-    ]
 
     def test_rng_no_drbg(self) -> None:
         """Check that a mostly complete library can't be built without a DRBG."""
